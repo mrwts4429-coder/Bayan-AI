@@ -1,54 +1,91 @@
-# 💠 Arabic News Classification & Abstractive Summarization System (Bayan AI)
+# 💠 Bayan AI — Arabic News Classification & Abstractive Summarization
 
-An advanced Natural Language Processing (NLP) framework designed for automated analysis of Arabic news articles. The project features a complete end-to-end pipeline that includes robust data preprocessing, multi-class topic classification, and fluent text summarization, all accessible through an interactive web interface.
+## 📌 Project Overview
 
----
+**Bayan AI** is a college team project in Natural Language Processing (NLP), designed to analyze Arabic news articles through an end-to-end pipeline for text preprocessing, multi-class topic classification, and abstractive text summarization.
+
+The project combines Arabic NLP techniques with an interactive Gradio web interface, allowing users to test the system and generate concise summaries of Arabic news articles.
+
+## 🎯 Project Objectives
+
+* Process and normalize Arabic news text.
+* Classify news articles into different topics.
+* Generate fluent abstractive summaries for long Arabic articles.
+* Evaluate summarization quality using ROUGE metrics.
+* Provide an interactive interface for testing the system.
 
 ## 🚀 Key Features
 
-- **Advanced Arabic Preprocessing (`cleaning.py`):** A dedicated pipeline for normalizing Arabic text, removing diacritics, fixing tokenization issues, and filtering out custom news-specific stopwords.
-- **Multi-Class Topic Classification:** Automated sorting of text articles into their respective news categories using machine learning techniques.
-- **Abstractive Text Summarization:** Leverages the **AraBART** architecture to generate fluent, context-aware, and concise summaries of long Arabic articles.
-- **Optimized Evaluation Metrics:** Features customized **ROUGE-1, ROUGE-2, and ROUGE-L** scoring with a space-based tokenizer built specifically to handle Arabic text correctly without dropping characters.
-- **Interactive Web Interface:** A minimalist, modern dark-themed dashboard powered by **Gradio** for seamless live testing and demonstration.
+* **Arabic Text Preprocessing:** Normalization, diacritics removal, tokenization improvements, and custom news-specific stopword filtering.
+* **Multi-Class Topic Classification:** Automatically categorizes Arabic news articles.
+* **Abstractive Summarization:** Uses the **AraBART** architecture to generate concise, context-aware summaries.
+* **Arabic ROUGE Evaluation:** Customized ROUGE-1, ROUGE-2, and ROUGE-L evaluation with a space-based tokenizer.
+* **Interactive Web Interface:** A Gradio-based dashboard for live testing and demonstration.
 
----
+## 🛠️ Tech Stack
 
-## 🛠️ Tech Stack & Libraries
-
-- **Language:** Python
-- **Core NLP Frameworks:** Transformers (Hugging Face), NLTK
-- **Machine Learning & Data Tools:** Scikit-Learn, Pandas, NumPy
-- **Evaluation:** Rouge-Score (with custom Arabic tokenizer support)
-- **User Interface:** Gradio (Modern Dark-Theme Aesthetic)
-
----
+* **Language:** Python
+* **NLP:** Hugging Face Transformers, NLTK
+* **Machine Learning & Data:** Scikit-learn, Pandas, NumPy
+* **Summarization Model:** AraBART
+* **Evaluation:** ROUGE-Score
+* **Interface:** Gradio
 
 ## 📁 Repository Structure
 
 ```text
-├── cleaning.py            # Data preprocessing & text normalization pipeline
-├── Final.py               # Main backend script (Model inference, Gradio UI, ROUGE evaluation)
+├── cleaning.py            # Arabic text preprocessing and normalization
+├── Final.py               # Model inference, Gradio interface, and ROUGE evaluation
 ├── arabic_news_small.csv  # Raw dataset sample
-└── cleaned4_news.csv     # Preprocessed and normalized clean dataset
-⚡ How to Run the Project
-1. Preprocess the Dataset
-Run the cleaning script to clean the raw news data and generate the normalized CSV file:
+└── cleaned4_news.csv      # Preprocessed dataset
+```
 
-Bash
+## 👩‍💻 My Role
 
-python cleaning.py
-2. Launch the Application & Evaluation
-Run the main script to compute the ROUGE metrics on your dataset and spin up the Gradio web dashboard:
+**Project Founder | Team Leader | Abstractive Summarization Lead**
 
-Bash
+I proposed the original idea for **Bayan AI** and led the team throughout the project.
 
-python Final.py
-📊 ROUGE Evaluation Results
-The abstractive summarization model achieves highly competitive state-of-the-art performance benchmarks on Arabic text matching:
+My main technical responsibility was the **Abstractive Text Summarization** component.
 
-ROUGE-1: 50.20%
+My contribution included:
 
-ROUGE-2: 47.33%
+* Designing the summarization part of the project.
+* Working with the **AraBART** architecture for Arabic abstractive summarization.
+* Generating concise, context-aware summaries from longer Arabic news articles.
+* Evaluating summarization performance using **ROUGE-1, ROUGE-2, and ROUGE-L**.
+* Contributing to the integration of the summarization component into the overall system.
+* Coordinating the team's work as the **Team Leader**.
 
-ROUGE-L: 49.49%
+## 📊 Summarization Evaluation
+
+The abstractive summarization component achieved the following ROUGE scores:
+
+| Metric  |  Score |
+| ------- | -----: |
+| ROUGE-1 | 50.20% |
+| ROUGE-2 | 47.33% |
+| ROUGE-L | 49.49% |
+
+## 👥 Team Project
+
+Bayan AI was developed collaboratively as a **college team project**.
+
+The project was divided among team members, with different members contributing to preprocessing, classification, summarization, evaluation, and system development.
+
+My role covered the **project idea, team leadership, and abstractive summarization component**.
+
+## 🚀 Future Improvements
+
+Possible future improvements include:
+
+* Improving Arabic summarization quality.
+* Experimenting with additional Arabic language models.
+* Expanding the news dataset.
+* Improving classification performance.
+* Enhancing the Gradio interface.
+* Supporting additional Arabic news domains.
+
+## 📚 Course Project
+
+**Bayan AI — Arabic NLP College Team Project**
